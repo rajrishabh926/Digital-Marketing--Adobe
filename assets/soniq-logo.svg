@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">SONIQ logo</title>
+  <desc id="desc">SONIQ audio brand logo with an electric blue soundwave symbol and white wordmark on a midnight black background.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42D7FF"/>
+      <stop offset="1" stop-color="#356BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="36" fill="#080D1B"/>
+  <g transform="translate(110 82)" fill="none" stroke="url(#blue)" stroke-width="22" stroke-linecap="round">
+    <path d="M0 92 Q35 20 70 92 T140 92 T210 92"/>
+    <path d="M0 150 Q35 78 70 150 T140 150 T210 150" opacity=".72"/>
+    <path d="M0 208 Q35 136 70 208 T140 208 T210 208" opacity=".45"/>
+  </g>
+  <text x="390" y="228" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" letter-spacing="12">SONIQ</text>
+  <text x="400" y="292" fill="#AAB8D4" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" letter-spacing="7">FEEL EVERY BEAT.</text>
+  <text x="400" y="335" fill="#AAB8D4" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" letter-spacing="7">LIVE EVERY MOMENT.</text>
+</svg>
