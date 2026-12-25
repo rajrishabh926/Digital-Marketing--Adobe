@@ -20,6 +20,12 @@ The campaign introduces SONIQ Wave Pro to Indian consumers aged 18–35, especia
 - Generate product consideration, enquiries and purchases.
 - Use measurable campaign KPIs to optimise media spending.
 
+## Campaign dashboard
+
+<p align="center"><img src="assets/soniq-dashboard.svg" alt="SONIQ digital marketing campaign dashboard" width="100%" /></p>
+
+The dashboard is a visual campaign-report mockup. All displayed metrics are illustrative academic data, not actual advertising results.
+
 ## Repository contents
 - [Campaign strategy](campaign-strategy.md) — brand positioning, audience, objectives, channels and measurement.
 - [Ad creatives and copy](ad-creatives.md) — sample advertisements for Google, Instagram, Facebook, LinkedIn and Snapchat.
