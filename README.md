@@ -1,4 +1,7 @@
 # SONIQ — Digital Marketing Campaign
+
+<p align="center"><img src="assets/soniq-logo.svg" alt="SONIQ brand logo" width="620" /></p>
+
 ## ADOBE Digital Marketing Skill Development Project (Batch 2026–28)
 
 **Company:** Rishabh Pvt. Ltd.  
